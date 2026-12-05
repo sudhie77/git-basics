@@ -1,2 +1,1 @@
-console.group("Hello World");
-console.log("This is a simple log message.");
+console.group("Hellhere comes trouble");
